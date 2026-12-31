@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>For Mily ❤️ | New Year Wish</title>
+<style>
+*{box-sizing:border-box} body{margin:0;min-height:100vh;color:#fff;font-family:system-ui,"Noto Sans Bengali",sans-serif;background:radial-gradient(circle at 20% 20%,#34205c 0,transparent 35%),radial-gradient(circle at 80% 70%,#4a173e 0,transparent 35%),linear-gradient(135deg,#090d26,#1c1234 55%,#290e2c);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(#fff9 1px,transparent 1px),radial-gradient(#f8b8db 1px,transparent 1px);background-size:65px 65px,103px 103px;background-position:0 0,30px 40px;opacity:.35;animation:twinkle 4s infinite alternate}
+@keyframes twinkle{to{opacity:.75}} .wrap{position:relative;z-index:1;width:min(92%,680px);margin:auto;padding:45px 0 60px;text-align:center}
+.tag{letter-spacing:3px;color:#f5b8d8;font-size:12px}.heart{font-size:46px;animation:pulse 1.4s infinite}@keyframes pulse{50%{transform:scale(1.15)}}
+h1{font-size:clamp(32px,8vw,58px);margin:8px 0;color:#ffe2f1;text-shadow:0 0 22px #ff6bb8} .sub{color:#e7cde0;line-height:1.8}
+.panel{margin:25px auto;padding:24px 20px;border:1px solid #ffffff30;border-radius:25px;background:#ffffff0d;backdrop-filter:blur(8px);box-shadow:0 15px 50px #0004}
+button{border:0;border-radius:999px;padding:12px 20px;margin:7px;background:linear-gradient(120deg,#ff79b7,#a88aff);color:#25112d;font-weight:750;font-size:15px;cursor:pointer;box-shadow:0 5px 20px #ed77b744}
+button:active{transform:scale(.97)} .wishes{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:18px}
+.wish{border-radius:16px;background:#ffffff13;border:1px solid #ffffff25;padding:14px 5px;cursor:pointer;font-size:22px}.wish small{display:block;font-size:11px;color:#f8cfe3;margin-top:4px}
+#message{min-height:75px;line-height:1.8;color:#ffe0ef;font-size:17px;margin-top:15px}
+.envelope{font-size:65px;cursor:pointer;display:inline-block;transition:.3s}.envelope:hover{transform:translateY(-5px) rotate(-4deg)}
+.letter{display:none;text-align:left;line-height:2;background:#fff0f7;color:#552444;border-radius:16px;padding:20px;margin-top:15px;white-space:pre-line}
+footer{margin-top:30px;color:#d9b9d2;font-size:13px}
+@media(max-width:420px){.wishes{grid-template-columns:repeat(3,1fr)}.panel{padding:19px 13px}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="tag">A LITTLE SURPRISE FOR YOU</div>
+  <div class="heart">❤️</div>
+  <h1>Happy New Year, Mily!</h1>
+  <p class="sub">নতুন বছরের শুরুটা হোক তোমার জন্য অনেক সুন্দর,<br>অনেক আনন্দ আর মিষ্টি মুহূর্তে ভরা। ✨</p>
+  <section class="panel">
+    <h2>১২টি ছোট্ট Wish 🌷</h2>
+    <p class="sub">একটা একটা করে যেকোনো সংখ্যায় চাপ দাও</p>
+    <div class="wishes" id="wishes"></div>
+    <div id="message">তোমার জন্য আমার ছোট্ট ছোট্ট শুভকামনাগুলো এখানে লুকানো আছে। 💗</div>
+  </section>
+  <section class="panel">
+    <h2>তোমার জন্য একটি চিঠি 💌</h2>
+    <div class="envelope" id="env" role="button" tabindex="0" aria-label="চিঠি খোলো">💌</div>
+    <div class="sub">খামটিতে চাপ দাও</div>
+    <div class="letter" id="letter">প্রিয় Mily,
+
+নতুন বছরের প্রতিটি দিন তোমার জীবনে বয়ে আনুক শান্তি, হাসি আর সুন্দর সব মুহূর্ত। তোমার স্বপ্নগুলো পূরণ হোক, আর প্রতিটি সকাল শুরু হোক নতুন আশায়।
+
+এই ছোট্ট ওয়িশটা শুধু তোমার জন্য। ভালো থেকো, নিজের যত্ন নিও, আর সবসময় হাসিখুশি থেকো। ❤️
+
+ইতি,
+Junayed</div>
+  </section>
+  <button id="music">♫ Music চালু করো</button>
+  <button onclick="window.scrollTo({top:0,behavior:'smooth'})">↑ আবার শুরু</button>
+  <footer>Made with ❤️ by Junayed · Happy New Year 2027</footer>
+</main>
+<audio id="song" loop>
+  <source src="https://cdn.pixabay.com/download/audio/2022/10/25/audio_946c7a5b3b.mp3?filename=romantic-piano-126742.mp3" type="audio/mpeg">
+</audio>
+<script>
+const wishes=[
+"তোমার প্রতিটি দিন আনন্দে ভরে উঠুক। 🌸",
+"তোমার সব সুন্দর স্বপ্ন পূরণ হোক। ✨",
+"সুস্থ থেকো, ভালো থেকো সবসময়। 💗",
+"জীবনে আসুক অনেক সাফল্য। 🌟",
+"মন খারাপের দিনগুলো দূরে থাকুক। 🦋",
+"প্রতিটি সকাল হোক নতুন আশার। 🌅",
+"তোমার চারপাশ ভরে থাকুক ভালোবাসায়। ❤️",
+"হাসিটা যেন সবসময় এমনই থাকে। 😊",
+"নতুন বছরে নতুন সুন্দর স্মৃতি হোক। 📸",
+"তোমার পথচলা হোক সহজ ও সুন্দর। 🌷",
+"নিজের ওপর বিশ্বাস রেখো সবসময়। 💫",
+"২০২৭ হোক তোমার জন্য অসাধারণ। 🎉"
+];
+const grid=document.getElementById('wishes');
+wishes.forEach((w,i)=>{const b=document.createElement('button');b.className='wish';b.innerHTML=`${i+1}<small>Wish ${i+1}</small>`;b.addEventListener('click',()=>document.getElementById('message').textContent=w);grid.appendChild(b)});
+const env=document.getElementById('env'),letter=document.getElementById('letter');
+function openLetter(){letter.style.display=letter.style.display==='block'?'none':'block';env.textContent=letter.style.display==='block'?'💖':'💌'}
+env.addEventListener('click',openLetter);env.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLetter()}});
+const song=document.getElementById('song'),music=document.getElementById('music');
+music.addEventListener('click',async()=>{try{if(song.paused){await song.play();music.textContent='♫ Music বন্ধ করো'}else{song.pause();music.textContent='♫ Music চালু করো'}}catch(e){music.textContent='Music চালু হয়নি — আবার চাপ দাও'}});
+</script>
+</body>
+</html>
